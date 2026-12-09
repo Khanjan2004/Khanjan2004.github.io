@@ -4,7 +4,7 @@
   "headline": "Economist · Applied Econometrics · Business Analytics",
   "location": "Tashkent, Uzbekistan",
   "intro": "I study World Economy and International Economic Relations at Tashkent State University of Economics. My research applies panel econometrics to energy, the digital economy and economic security, with a focus on Central Asia. I also teach statistics and Stata, and I publish video lessons on YouTube.",
-  "email": "Ubaydulloxoshimjonov@gmail.com",
+  "emails": ["u.xoshimjonov@tsue.uz", "Ubaydulloxoshimjonov@gmail.com"],
   "interests": [
     "Foreign direct investment",
     "International trade",
