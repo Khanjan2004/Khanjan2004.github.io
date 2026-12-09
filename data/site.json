@@ -1,0 +1,133 @@
+{
+  "name": "Ubaydullo Xoshimjonov",
+  "title": "Economist · Econometrics · Business Analytics",
+  "headline": "Economist · Applied Econometrics · Business Analytics",
+  "location": "Tashkent, Uzbekistan",
+  "intro": "I study World Economy and International Economic Relations at Tashkent State University of Economics. My research applies panel econometrics to energy, the digital economy and economic security, with a focus on Central Asia. I also teach statistics and Stata, and I publish video lessons on YouTube.",
+  "email": "Ubaydulloxoshimjonov@gmail.com",
+  "interests": [
+    "Foreign direct investment",
+    "International trade",
+    "Development economics",
+    "Digital economy",
+    "Econometrics",
+    "Economic security",
+    "Central Asian development"
+  ],
+  "languages": ["English", "German", "Turkish", "Arabic", "Chinese"],
+  "links": [
+    { "label": "YouTube", "url": "https://www.youtube.com/@UBAYDULLO_XOSHIMJONOV" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ubaydullo-xoshimjonov-3a1a93297/" },
+    { "label": "ResearchGate", "url": "https://www.researchgate.net/profile/Ubaydullo-Xoshimjonov-2" },
+    { "label": "ORCID", "url": "https://orcid.org/0009-0001-1876-8291" },
+    { "label": "GitHub", "url": "https://github.com/Khanjan2004" },
+    { "label": "Telegram", "url": "https://t.me/XoshimjonovUbaydullo" }
+  ],
+  "youtube": {
+    "url": "https://www.youtube.com/@UBAYDULLO_XOSHIMJONOV",
+    "videos": []
+  },
+  "research": [
+    {
+      "title": "Green Transformation in Transition Economies",
+      "subtitle": "Panel ARDL evidence from post-Soviet states",
+      "summary": "Long-run and short-run links between economic growth, energy consumption and CO₂ emissions.",
+      "meta": ["8 countries", "2003–2024", "N = 176", "Pooled Mean Group ARDL", "Stata"]
+    },
+    {
+      "title": "Does Economic Development Increase Cyber Vulnerabilities?",
+      "subtitle": "Panel econometrics",
+      "summary": "How income growth, internet penetration and ICT infrastructure relate to national cybersecurity exposure.",
+      "meta": ["8 countries", "2010–2024", "N = 120", "Stata 17"]
+    },
+    {
+      "title": "Can Digitalization Overcome Geographic Trade Barriers?",
+      "subtitle": "Causal inference on landlocked developing countries",
+      "summary": "Whether digital infrastructure reduces the trade-cost penalty faced by landlocked developing countries.",
+      "meta": ["Panel data", "Causal inference"],
+      "status": "In progress"
+    },
+    {
+      "title": "Artificial Intelligence in Education and the Digital Preconditions of Tertiary Expansion in Uzbekistan",
+      "subtitle": "ARDL evidence, 2000–2023",
+      "summary": "Long-run relationships between digital conditions, AI in education and tertiary enrolment in Uzbekistan.",
+      "meta": ["ARDL", "2000–2023", "Uzbekistan"],
+      "status": "Preprint"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Assistant Editor",
+      "org": "University Journal, TSUE",
+      "period": "Nov 2025 – Feb 2026"
+    },
+    {
+      "role": "Research and statistical support",
+      "org": "PhD and academic research",
+      "period": "2024 – present",
+      "details": "Stata guidance and statistical analysis for five PhD dissertations in construction, microbiology, physical education, oncology and marketing economics. Contributed data processing and analysis to three Scopus-indexed papers, not as an author."
+    },
+    {
+      "role": "Assistant Analyst",
+      "org": "DFactory"
+    },
+    {
+      "role": "Assistant Teacher, Stata",
+      "org": "PhD Sari Qadam project",
+      "period": "January 2024",
+      "details": "Practical exercises, data analysis guidance and explanation of statistical methods for PhD participants."
+    },
+    {
+      "role": "Intern",
+      "org": "Economic Assembly",
+      "period": "Summer 2024",
+      "details": "Research and analysis support, assisting with reports, and observing economic policy discussions."
+    },
+    {
+      "role": "English teacher and course organizer",
+      "org": "Online, Telegram channel",
+      "period": "2022 – October 2023",
+      "details": "Taught English online and organized challenges and intensive training courses."
+    },
+    {
+      "role": "Mathematics mentor",
+      "org": "Volunteer",
+      "period": "2020 – 2022",
+      "details": "Helped peers prepare for university during the pandemic, remotely and in person."
+    }
+  ],
+  "education": [
+    {
+      "role": "BSc, World Economy and International Economic Relations",
+      "org": "Tashkent State University of Economics",
+      "period": "2023 – 2027 (expected)",
+      "details": "Department of World Economy and International Economic Relations."
+    }
+  ],
+  "skills": [
+    { "area": "Econometrics", "items": ["Stata (advanced)", "Panel data models", "ARDL and PMG-ARDL", "Regression and diagnostics"] },
+    { "area": "Programming and data", "items": ["Python (Pandas, NumPy, Matplotlib)", "SQL, SQLite and SQL Server", "R, MATLAB and SPSS", "PHP and REST APIs"] },
+    { "area": "Business analytics", "items": ["Power BI", "Excel", "KPI reporting and dashboards"] },
+    { "area": "Other", "items": ["Git and GitHub", "Academic writing", "Web development"] }
+  ],
+  "courses": [
+    {
+      "title": "Online Stata and Statistics Course",
+      "platform": "Free, online, for PhD and Master's students",
+      "period": "May 2024",
+      "description": "Guided practical exercises and statistical concepts, applied to real data in Stata."
+    },
+    {
+      "title": "Online English Lessons and Challenges",
+      "platform": "Telegram channel",
+      "period": "2022 – October 2023",
+      "description": "Taught English online and organized challenges and intensive training courses."
+    },
+    {
+      "title": "Mathematics Preparation",
+      "platform": "Volunteer mentoring",
+      "period": "2020 – 2022",
+      "description": "Helped peers review topics and prepare for university entrance."
+    }
+  ]
+}
