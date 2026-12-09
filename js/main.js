@@ -64,9 +64,12 @@
     $('location').textContent = data.location;
     $('intro').textContent = data.intro;
 
-    var email = $('email');
-    email.href = 'mailto:' + data.email;
-    email.textContent = 'Email ' + data.email;
+    var addresses = data.emails || (data.email ? [data.email] : []);
+    fill($('emails'), addresses, function (addr) {
+      var a = make('a', 'btn', 'Email ' + addr);
+      a.href = 'mailto:' + addr;
+      return a;
+    });
 
     fill($('interests'), data.interests, function (t) { return make('li', '', t); });
     fill($('languages'), data.languages, function (t) { return make('li', '', t); });
